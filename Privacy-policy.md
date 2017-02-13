@@ -1,0 +1,1 @@
+This document explains how Talkie uses private data such as audio recordings.
